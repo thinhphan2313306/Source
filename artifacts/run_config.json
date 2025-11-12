@@ -1,0 +1,19 @@
+{
+  "data": "dataset/songs_normalize.csv",
+  "split_year": 2018,
+  "genre_mode": "target",
+  "weight_mode": "none",
+  "alpha": 50.0,
+  "lambda_decay": 0.5,
+  "features": [
+    "danceability",
+    "energy",
+    "valence",
+    "acousticness",
+    "speechiness",
+    "instrumentalness",
+    "liveness",
+    "tempo",
+    "duration_ms"
+  ]
+}
